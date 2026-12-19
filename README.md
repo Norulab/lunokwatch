@@ -1,8 +1,8 @@
 <a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="160" alt="Norulab" /></a>
 
-This is Norulab's contribution fork of [lunokWatch](https://github.com/lunokjod/watch). Rivage · Crique Azur was [merged into upstream development](https://github.com/lunokjod/watch/pull/20). See the [Norulab guide for LilyGO T-Watch](https://norulab.com/en/watch-faces/#rivage-t-watch). The merge does not by itself establish a new stable firmware release. Physical watch testing remains to be done.
+This is Norulab's contribution fork of [lunokWatch](https://github.com/lunokjod/watch). Rivage · Crique Azur was [merged into upstream development](https://github.com/lunokjod/watch/pull/20). See the [lunokWatch setup guide for LilyGO T-Watch](https://norulab.com/en/watch-faces/#rivage-lunokwatch). The merge does not by itself establish a new stable firmware release. Physical watch testing remains to be done.
 
-[Explore Norulab’s Garmin watch faces](https://norulab.com/garmin-watch-faces/).
+The [paid Garmin edition of Rivage](https://norulab.com/garmin-watch-faces/rivage/) pairs two coastal designs with three colour palettes. [All Garmin watch faces](https://norulab.com/garmin-watch-faces/).
 
 ---
 
